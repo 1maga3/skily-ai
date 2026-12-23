@@ -124,6 +124,20 @@ ul,ol{list-style:none;padding:0}
 @media(min-width:1900px){.own>.wrap{gap:90px;min-height:calc(100vh - 160px)}.ownt{font-size:34px;max-width:740px;margin-top:48px;gap:40px}.own .note,.own2 .note{font-size:21px;max-width:600px;margin-top:40px}}
 .own2{background:var(--bg);display:grid;gap:18px}.own2 .btn{justify-self:start}
 @media(max-width:999px){.own2 .demo{margin-inline:-18px;padding-inline:calc(50% + 18px - 197.500px*var(--s))}}
+.case{background:var(--lab)}.ch p{font-size:18px;line-height:1.45;margin-top:12px;max-width:560px}
+.case ol{list-style:none;margin:28px 0 0;padding:0}.case li{display:grid;gap:10px;padding:20px 0;border-top:2px solid var(--k)}
+.case h3{font:400 24px/1.1 "Dela Gothic One",sans-serif}.case li p{font-size:18px;line-height:1.45;max-width:34em}
+.case .trap{background:var(--k);color:#fff;margin:0 -18px;padding:26px 18px}.case .trap+li{border-top:0}
+.trap dl{display:grid;gap:14px;margin:18px 0 0}.trap dt{font-size:17px}.trap dd{margin:2px 0 0;font:400 26px/1.1 "Dela Gothic One",sans-serif}.trap dl div:last-child dd{color:var(--bg)}
+.sw2{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin-top:16px}.sw2 b{font:400 26px/1.1 "Dela Gothic One",sans-serif}
+.ph3{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:14px -18px 4px;padding:0 18px;scroll-padding:18px}.ph3::-webkit-scrollbar{display:none}.ph3 img{flex:none;width:min(74vw,300px);height:auto;scroll-snap-align:start}
+.case li .cred{font-size:14px;line-height:1.45;max-width:60em}.cred a{color:inherit}
+@media(min-width:1000px){.case .ch{display:grid;grid-template-columns:1fr 1.250fr;gap:40px;align-items:end}.ch p{font-size:23px}.case ol{margin-top:48px}
+.case li{grid-template-columns:1fr 1.250fr;gap:40px;padding:30px 0}.case h3{font-size:clamp(28px,2.600vw,40px)}.case li p{font-size:22px}
+.case .trap{margin:0 -40px;padding:44px 40px}.trap dl{grid-template-columns:1fr 1fr;gap:32px;margin-top:28px}.trap dt{font-size:20px}.trap dd{font-size:clamp(26px,2.700vw,42px)}.sw2 b{font-size:clamp(26px,2.700vw,42px)}
+.scr3 .ph3,.scr3 .cred{grid-column:1/-1}.ph3{gap:clamp(24px,5vw,120px);justify-content:center;overflow:visible;margin:10px 0 0;padding:0}.ph3 img{width:min(26%,46vh)}.case li .cred{font-size:16px}}
+@media(min-width:1000px) and (max-width:1300px){.ownt{font-size:19px;margin-top:24px;gap:20px}.own .note{margin-top:18px}}
+@media(min-width:1900px){.ch p,.case li p{font-size:32px}.case h3{font-size:56px}.case li{padding:44px 0}.case .trap{margin:0 -64px;padding:64px}.trap dt{font-size:27px}.trap dd{font-size:54px}.sw2 b{font-size:54px}.case li .cred{font-size:21px}}
 footer{color:#fff;padding-block:64px calc(56px + env(safe-area-inset-bottom))}
 footer p{max-width:620px;margin-top:20px;color:#D6D6D2}
 
@@ -254,7 +268,7 @@ footer .big{font-size:80px;max-width:1500px!important}footer p{max-width:900px}
 <div class="bar" id="bar"><div class="wrap"><label class="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.500"/><path d="M15 15l6 6"/></svg><input id="q" type="search" aria-label="Поиск" placeholder="Ваша задача" autocomplete="off"></label><div id="jump" role="group" aria-label="Разделы"></div></div></div>
 <div id="list"></div>
 <div class="none" id="empty" role="status" hidden><div class="wrap"><h2 id="eh">Такого скила пока нет</h2><p id="why"></p><button class="btn" id="reset">Показать все</button></div></div>
-<section class="own" id="own"><div class="wrap"><div><h2><span style="white-space:nowrap">Senior-<br class="br">дизайнер</span></h2><div class="ownt"><p>Наш скил. Агент получает размеры и&nbsp;приёмы из&nbsp;настоящих приложений, и&nbsp;каждая деталь встаёт на&nbsp;место. Скоро будет здесь.</p><div class="acts"><a class="btn" href="#senior-designer">Что он умеет</a><button class="btn alt" data-mix="demo">Собрать</button></div></div><p class="note">Приложения выдуманы, экраны и&nbsp;картинки мы сделали сами.<span class="mouse"> Любую деталь можно взять мышкой и&nbsp;бросить.</span></p></div><div class="demo" id="demo" aria-hidden="true"></div></div></section>
+<section class="own" id="own"><div class="wrap"><div><h2>Senior<br>product<br>дизайнер</h2><div class="ownt"><p>Наш скил. Сначала агент разбирает проблему: где люди ошибаются и&nbsp;почему. Потом выбирает решение, собирает экран и&nbsp;готовит проверку на&nbsp;людях. Скоро будет здесь.</p><div class="acts"><a class="btn" href="#senior-designer">Как он работает</a><button class="btn alt" data-mix="demo">Собрать</button></div></div><p class="note">Приложения выдуманы, экраны и&nbsp;картинки мы сделали сами.<span class="mouse"> Любую деталь можно взять мышкой и&nbsp;бросить.</span></p></div><div class="demo" id="demo" aria-hidden="true"></div></div></section>
 </main>
 <footer><div class="wrap"><p class="big" style="color:#fff;max-width:1000px;margin:0">Мы прочитали каждый скил, но&nbsp;не&nbsp;запускали.</p><p>Скил может выполнять команды на&nbsp;вашем компьютере, поэтому прочитайте его перед установкой.</p><p>Скилы принадлежат их&nbsp;авторам. Мы описываем их своими словами и&nbsp;даём ссылку на&nbsp;источник.</p></div></footer>
 </div>
@@ -315,7 +329,7 @@ let uid = 0;
 const cart = (s, face) => { const id = 'm' + ++uid; return `<span class="c" aria-hidden="true"><svg viewBox="0 0 200 232"><path fill="#262626" d="M12 0h176a12 12 0 0 1 12 12v186h-8v34H8v-34H0V12A12 12 0 0 1 12 0z"/><path fill="#444" d="M12 0h176a12 12 0 0 1 12 12v3a12 12 0 0 0-12-12H12A12 12 0 0 0 0 15v-3A12 12 0 0 1 12 0z"/><g fill="#111"><rect x="38" y="12" width="124" height="5" rx="2.500"/><rect x="38" y="22" width="124" height="5" rx="2.500"/><path d="M86 204h28l-14 16z"/></g><g fill="${face || tone(s.category)[1]}"><rect x="14" y="36" width="172" height="158" rx="7"/></g><clipPath id="${id}"><rect x="22" y="80" width="156" height="106" rx="3"/></clipPath><g clip-path="url(#${id})"><g class="art" style="--a:${tone(s.category)[0]}" transform="translate(22 83)">${ART[s.id] || PLAIN}</g></g></svg><b class="${s.name.length > 24 ? 'l' : ''}">${esc(s.name)}</b></span>`; };
 document.head.insertAdjacentHTML('beforeend', '<style>.art .k{fill:#171717}.art .w{fill:#fff}.art .a{fill:var(--a)}.art .s,.art .sw,.art .sa{fill:none;stroke:#171717;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.art .sw{stroke:#fff}.art .sa{stroke:var(--a)}</style>');
 
-const OWN = 'senior-дизайнер maga дизайн экраны экран приложения кабинеты админки интерфейс макет нарисовать';
+const OWN = 'senior-дизайнер senior product designer продуктовый дизайнер анализ проблема исследование кейс метрики maga дизайн экраны экран приложения кабинеты админки интерфейс макет нарисовать';
 let D = { skills: [], categories: [] }, y = 0, cur = -1;
 const catName = id => (D.categories.find(c => c.id === id) || {}).title || '';
 // Русские окончания: у длинных слов сравниваем без двух последних букв.
@@ -406,9 +420,18 @@ const skill = s => hero(s, esc(s.title || s.name), `${esc(s.name)}, автор $
 (s.prompt ? `<section class="talk"><div class="eyes" aria-hidden="true"><i></i><i></i></div><h2 class="hid">Можно попросить</h2><p class="ask" id="say">${esc(s.prompt)}</p><button data-copy="say">Скопировать запрос</button></section>` : '') +
 inside('Чем поможет', esc(s.why), s.includes) +
 `<p class="who">Автор скила ${a(s.author_url, s.author)}. Лицензия: ${a(s.license_url, s.license || 'не указана')}. ${s.stars != null ? `Звёзд у&nbsp;репозитория: ${num(s.stars).replace(/\.$/, '')}. ` : ''}${date(s.updated) ? `Скил изменён ${date(s.updated)}, ` : ''}${date(s.updated) ? 'мы' : 'Мы'} прочитали его ${date(s.checked || D.checked)}.</p>`;
-const own = () => hero({ id: 'senior-designer', category: 'design' }, '<span style="white-space:nowrap">Senior-дизайнер</span>', 'Наш скил, автор Maga', 'Агент собирает экраны по&nbsp;размерам и&nbsp;приёмам из&nbsp;настоящих приложений. Скил ещё готовится, скоро здесь появится команда установки.') +
+const own = () => hero({ id: 'senior-designer', category: 'design' }, 'Senior product<br>дизайнер', 'Наш скил, автор Maga', 'Агент идёт от&nbsp;проблемы, а&nbsp;не&nbsp;от&nbsp;картинки: разбирает, где люди ошибаются, выбирает решение и&nbsp;только потом собирает экран. Скил ещё готовится, скоро здесь появится команда установки.') +
+`<section class="stick case"><div class="ch"><h2>Один вопрос, семь шагов</h2><p>Выдуманный прокат машин в&nbsp;Ташкенте. Клиент вернул машину, а&nbsp;залог 3&nbsp;000&nbsp;000&nbsp;сум не&nbsp;пришёл. Каждый четвёртый звонит в&nbsp;поддержку.</p></div><ol>
+<li><h3>Разбирает проблему</h3><p>Клиент уезжает и&nbsp;не&nbsp;знает двух вещей: когда вернут деньги и&nbsp;всё&nbsp;ли в&nbsp;порядке с&nbsp;машиной.</p></li>
+<li class="trap"><h3>Находит ловушку</h3><div><p>Машину часто осматривают, когда клиент уже уехал. Потом приходит удержание за&nbsp;царапину, и&nbsp;он в&nbsp;неё не&nbsp;верит.</p><dl><div><dt>Машину вернули</dt><dd>17&nbsp;декабря</dd></div><div><dt>Нашли царапину</dt><dd>24&nbsp;декабря</dd></div></dl></div></li>
+<li><h3>Смотрит на&nbsp;других</h3><p>Как похожие экраны устроены в&nbsp;сильных приложениях: что крупно, что рядом, где кнопка. Для этого нужен ваш доступ к&nbsp;Mobbin или снимки экранов.</p></li>
+<li><h3>Выбирает решение</h3><div><p>Клиент сам снимает машину при возврате, с&nbsp;тех&nbsp;же мест, что при выдаче. А&nbsp;вместо общих слов видит дату.</p><p class="sw2"><s>В обработке</s><b>до&nbsp;27&nbsp;декабря</b></p></div></li>
+<li class="scr3"><h3>Собирает экраны</h3><p>Их нарисовал агент с&nbsp;этим скилом: обычный возврат, ожидание и&nbsp;спор о&nbsp;царапине.</p><div class="ph3" tabindex="0" role="group" aria-label="Три экрана проката">${['Возврат машины: приложение просит снять правый передний угол, рядом снимок при выдаче', 'Поездка: залог вернут до 27 декабря, ниже шаги, которых ждут', 'Удержание 450 000 сум: два снимка одного места, кнопки «Согласиться» и «Не согласен»'].map((t, i) => `<img src="img/zalog-${i}.webp" width="750" height="1624" loading="lazy" decoding="async" alt="${t}">`).join('')}</div><p class="cred">Имена, номер и&nbsp;суммы придуманы. Фото: <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC&nbsp;BY&nbsp;2.0</a>, «2011 Kia Optima», Richard Howe. Номер заменён, царапина дорисована, снимки обрезаны.</p></li>
+<li><h3>Готовит проверку</h3><p>Пишет задание для людей и&nbsp;вопрос на&nbsp;понимание, например: «Когда вернётся залог?» Позвать людей нужно вам, ответы он не&nbsp;придумывает.</p></li>
+<li><h3>Решает, что&nbsp;измерить</h3><p>Здесь это звонки про залог: сейчас звонит каждый четвёртый. И&nbsp;выписывает вопросы заказчику: «Если на&nbsp;снимке клиента царапины нет, удержание снимаем?»</p></li>
+</ol></section>` +
 `<section class="stick own2"><div><h2>Разбросайте и&nbsp;соберите</h2><div class="ownt"><button class="btn" data-mix="demo2">Собрать</button></div><p class="note">Приложения выдуманы, экраны и&nbsp;картинки мы сделали сами.<span class="mouse"> Любую деталь можно взять мышкой и&nbsp;бросить.</span></p></div><div class="demo" id="demo2" aria-hidden="true"></div></section>` +
-inside('Не&nbsp;подойдёт', 'Для лендингов, презентаций и&nbsp;иллюстраций.', ['Мобильные экраны: размеры, карточки, формы, меню', 'Кабинеты и админки: таблицы, числа, боковое меню', 'Состояния: пусто, ошибка, загрузка, нет сети', 'Проверка готового экрана: отступы, контраст, признаки ИИ']);
+inside('Не&nbsp;подойдёт', 'Для рекламных лендингов и&nbsp;иллюстраций. И&nbsp;разговор с&nbsp;живыми людьми он не&nbsp;заменит.', ['Глубина по задаче: мелкую правку сделает сразу, проблему разберёт целиком', 'Точные размеры из настоящих приложений и кабинетов', 'Состояния: пусто, ошибка, загрузка, нет сети', 'Проверка готового экрана: отступы, контраст, признаки ИИ']);
 
 // Три выдуманных приложения. Каждая деталь .pc лежит на своём месте, а разлёт считает demo(). Картинки наши, сделаны в Blender.
 const pc = (x, y, body, st = '', cls = '') => `<div class="pc ${cls}" style="left:${x}px;top:${y}px;${st}">${body}</div>`;
@@ -465,7 +488,7 @@ ${pc(16, 682, 'Сохранить билет', 'width:343px', 'cta tap')}`);
 
 // Пружина на каждую деталь: её можно прервать, схватить и бросить
 const demo = el => {
-  el.innerHTML = [POOL, CLAY, TRAIN].map((h, i) => `<div class="ph">${i === 1 ? `<div class="in">${cart({ id: 'senior-designer', name: 'senior-designer', category: 'design' }, '#fff')}</div>` : ''}${h}</div>`).join('');
+  el.innerHTML = [POOL, CLAY, TRAIN].map((h, i) => `<div class="ph">${i === 1 ? `<div class="in">${cart({ id: 'senior-designer', name: 'senior-product-designer', category: 'design' }, '#fff')}</div>` : ''}${h}</div>`).join('');
   const q = s => [...el.querySelectorAll(s)], btn = document.querySelector(`[data-mix="${el.id}"]`), still = calm.matches;
   const P = q('.pc').map((n, i) => ({ n, i, x: 0, y: 0, r: 0, s: 1, vx: 0, vy: 0, vr: 0, tx: 0, ty: 0, tr: 0, ts: 1, at: 0 }));
   const by = new Map(P.map(p => [p.n, p])), rnd = i => { const v = Math.sin(i * 91.7 + 4.1) * 43758.5; return v - Math.floor(v); };
@@ -577,7 +600,7 @@ const route = () => {
     $('nx').hidden = !n;
     if (n) { $('nx').href = '#skill-' + n.id; $('nx').style.cssText = vars(n.category); $('page').style.setProperty('--nx', tone(n.category)[0]); $('nx').innerHTML = `<div class="wrap"><div><h2>${esc(n.title)}</h2><p>Это следующий скил, откройте его</p></div>${cart(n)}</div>`; }
   }
-  document.title = on ? (mine ? 'Senior-дизайнер' : s.title || s.name) + ', скил для ИИ-агента' : 'Скилы для ИИ-агентов';
+  document.title = on ? (mine ? 'Senior product дизайнер' : s.title || s.name) + ', скил для ИИ-агента' : 'Скилы для ИИ-агентов';
   scrollTo({ top: on ? 0 : y, behavior: 'instant' });
 };
 
